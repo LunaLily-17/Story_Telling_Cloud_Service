@@ -1,0 +1,10 @@
+NAME                                       IMAGE                                    COMMAND                  SERVICE      CREATED         STATUS                          PORTS
+story_telling_cloud_service-api-1          story_telling_cloud_service-api          "uvicorn app.main:ap…"   api          2 minutes ago   Up About a minute (healthy)     
+story_telling_cloud_service-character-1    story_telling_cloud_service-character    "uvicorn agents.serv…"   character    2 minutes ago   Up 2 minutes (healthy)          
+story_telling_cloud_service-dialogue-1     story_telling_cloud_service-dialogue     "uvicorn agents.serv…"   dialogue     2 minutes ago   Up 2 minutes (healthy)          
+story_telling_cloud_service-gateway-1      haproxy:3.2-alpine                       "docker-entrypoint.s…"   gateway      2 minutes ago   Up About a minute (healthy)     127.0.0.1:8000->8000/tcp
+story_telling_cloud_service-migrate-1      story_telling_cloud_service-migrate      "alembic upgrade head"   migrate      2 minutes ago   Exited (0) About a minute ago   
+story_telling_cloud_service-plot-1         story_telling_cloud_service-plot         "uvicorn agents.serv…"   plot         2 minutes ago   Up 2 minutes (healthy)          
+story_telling_cloud_service-postgres-1     postgres:16-alpine                       "docker-entrypoint.s…"   postgres     2 minutes ago   Up 2 minutes (healthy)          5432/tcp
+story_telling_cloud_service-refinement-1   story_telling_cloud_service-refinement   "uvicorn agents.serv…"   refinement   2 minutes ago   Up 2 minutes (healthy)          
+story_telling_cloud_service-worker-1       story_telling_cloud_service-worker       "python -m app.worker"   worker       2 minutes ago   Up About a minute (healthy)     

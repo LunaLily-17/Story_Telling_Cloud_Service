@@ -1,0 +1,241 @@
+{
+  "measured_at_utc": "2026-12-01T09:51:15.356218+00:00",
+  "url": "http://localhost:8001",
+  "label": "azure-docker-two-replicas",
+  "model_mode": "mock",
+  "poll_interval_s": 0.2,
+  "cases": [
+    {
+      "workload": "independent",
+      "users": 1,
+      "rounds": 5,
+      "started_after_s": 0.033,
+      "duration_s": 4.03,
+      "submitted": 5,
+      "completed": 5,
+      "conflicts": 0,
+      "failed": 0,
+      "poll_requests": 24,
+      "http_requests_per_s": 7.2,
+      "jobs_per_s": 1.24,
+      "completed_chapters_per_s": 1.24,
+      "completion_pct": 100.0,
+      "conflict_pct": 0.0,
+      "submission_ms": {
+        "p50": 6.23,
+        "p95": 25.69
+      },
+      "terminal_ms": {
+        "p50": 831.98,
+        "p95": 872.2
+      },
+      "completed_ms": {
+        "p50": 831.98,
+        "p95": 872.2
+      }
+    },
+    {
+      "workload": "independent",
+      "users": 5,
+      "rounds": 5,
+      "started_after_s": 4.094,
+      "duration_s": 4.888,
+      "submitted": 25,
+      "completed": 25,
+      "conflicts": 0,
+      "failed": 0,
+      "poll_requests": 128,
+      "http_requests_per_s": 31.3,
+      "jobs_per_s": 5.11,
+      "completed_chapters_per_s": 5.11,
+      "completion_pct": 100.0,
+      "conflict_pct": 0.0,
+      "submission_ms": {
+        "p50": 18.29,
+        "p95": 65.29
+      },
+      "terminal_ms": {
+        "p50": 889.11,
+        "p95": 1115.3
+      },
+      "completed_ms": {
+        "p50": 889.11,
+        "p95": 1115.3
+      }
+    },
+    {
+      "workload": "independent",
+      "users": 10,
+      "rounds": 5,
+      "started_after_s": 9.039,
+      "duration_s": 6.724,
+      "submitted": 50,
+      "completed": 50,
+      "conflicts": 0,
+      "failed": 0,
+      "poll_requests": 280,
+      "http_requests_per_s": 49.08,
+      "jobs_per_s": 7.44,
+      "completed_chapters_per_s": 7.44,
+      "completion_pct": 100.0,
+      "conflict_pct": 0.0,
+      "submission_ms": {
+        "p50": 42.86,
+        "p95": 117.12
+      },
+      "terminal_ms": {
+        "p50": 950.29,
+        "p95": 1636.87
+      },
+      "completed_ms": {
+        "p50": 950.29,
+        "p95": 1636.87
+      }
+    },
+    {
+      "workload": "independent",
+      "users": 20,
+      "rounds": 5,
+      "started_after_s": 15.938,
+      "duration_s": 8.456,
+      "submitted": 100,
+      "completed": 100,
+      "conflicts": 0,
+      "failed": 0,
+      "poll_requests": 593,
+      "http_requests_per_s": 81.96,
+      "jobs_per_s": 11.83,
+      "completed_chapters_per_s": 11.83,
+      "completion_pct": 100.0,
+      "conflict_pct": 0.0,
+      "submission_ms": {
+        "p50": 78.07,
+        "p95": 194.49
+      },
+      "terminal_ms": {
+        "p50": 1208.87,
+        "p95": 1803.65
+      },
+      "completed_ms": {
+        "p50": 1208.87,
+        "p95": 1803.65
+      }
+    },
+    {
+      "workload": "hotspot",
+      "users": 1,
+      "rounds": 5,
+      "started_after_s": 24.707,
+      "duration_s": 3.818,
+      "submitted": 5,
+      "completed": 5,
+      "conflicts": 0,
+      "failed": 0,
+      "poll_requests": 23,
+      "http_requests_per_s": 7.33,
+      "jobs_per_s": 1.31,
+      "completed_chapters_per_s": 1.31,
+      "completion_pct": 100.0,
+      "conflict_pct": 0.0,
+      "submission_ms": {
+        "p50": 8.3,
+        "p95": 19.53
+      },
+      "terminal_ms": {
+        "p50": 834.32,
+        "p95": 852.74
+      },
+      "completed_ms": {
+        "p50": 834.32,
+        "p95": 852.74
+      }
+    },
+    {
+      "workload": "hotspot",
+      "users": 5,
+      "rounds": 5,
+      "started_after_s": 28.563,
+      "duration_s": 4.398,
+      "submitted": 25,
+      "completed": 5,
+      "conflicts": 20,
+      "failed": 0,
+      "poll_requests": 118,
+      "http_requests_per_s": 32.52,
+      "jobs_per_s": 5.68,
+      "completed_chapters_per_s": 1.14,
+      "completion_pct": 20.0,
+      "conflict_pct": 80.0,
+      "submission_ms": {
+        "p50": 18.18,
+        "p95": 33.58
+      },
+      "terminal_ms": {
+        "p50": 868.03,
+        "p95": 902.75
+      },
+      "completed_ms": {
+        "p50": 676.02,
+        "p95": 878.34
+      }
+    },
+    {
+      "workload": "hotspot",
+      "users": 10,
+      "rounds": 5,
+      "started_after_s": 33.012,
+      "duration_s": 4.517,
+      "submitted": 50,
+      "completed": 5,
+      "conflicts": 45,
+      "failed": 0,
+      "poll_requests": 232,
+      "http_requests_per_s": 62.43,
+      "jobs_per_s": 11.07,
+      "completed_chapters_per_s": 1.11,
+      "completion_pct": 10.0,
+      "conflict_pct": 90.0,
+      "submission_ms": {
+        "p50": 43.12,
+        "p95": 92.89
+      },
+      "terminal_ms": {
+        "p50": 887.94,
+        "p95": 991.56
+      },
+      "completed_ms": {
+        "p50": 867.41,
+        "p95": 950.72
+      }
+    },
+    {
+      "workload": "hotspot",
+      "users": 20,
+      "rounds": 5,
+      "started_after_s": 37.606,
+      "duration_s": 5.066,
+      "submitted": 100,
+      "completed": 5,
+      "conflicts": 95,
+      "failed": 0,
+      "poll_requests": 439,
+      "http_requests_per_s": 106.39,
+      "jobs_per_s": 19.74,
+      "completed_chapters_per_s": 0.99,
+      "completion_pct": 5.0,
+      "conflict_pct": 95.0,
+      "submission_ms": {
+        "p50": 84.2,
+        "p95": 174.66
+      },
+      "terminal_ms": {
+        "p50": 903.61,
+        "p95": 1104.03
+      },
+      "completed_ms": {
+        "p50": 784.24,
+        "p95": 918.45
+      }
+    }
+  ]
+}

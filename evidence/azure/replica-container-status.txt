@@ -1,0 +1,16 @@
+NAME                          IMAGE                       COMMAND                  SERVICE      CREATED              STATUS                          PORTS
+story-evidence-api-1          story-evidence-api          "uvicorn app.main:ap…"   api          4 minutes ago        Up 4 minutes (healthy)          
+story-evidence-api-2          story-evidence-api          "uvicorn app.main:ap…"   api          About a minute ago   Up About a minute (healthy)     
+story-evidence-character-1    story-evidence-character    "uvicorn agents.serv…"   character    4 minutes ago        Up 4 minutes (healthy)          
+story-evidence-character-2    story-evidence-character    "uvicorn agents.serv…"   character    About a minute ago   Up About a minute (healthy)     
+story-evidence-dialogue-1     story-evidence-dialogue     "uvicorn agents.serv…"   dialogue     4 minutes ago        Up 4 minutes (healthy)          
+story-evidence-dialogue-2     story-evidence-dialogue     "uvicorn agents.serv…"   dialogue     About a minute ago   Up About a minute (healthy)     
+story-evidence-gateway-1      haproxy:3.2-alpine          "docker-entrypoint.s…"   gateway      4 minutes ago        Up 4 minutes (healthy)          127.0.0.1:8001->8000/tcp
+story-evidence-migrate-1      story-evidence-migrate      "alembic upgrade head"   migrate      4 minutes ago        Exited (0) About a minute ago   
+story-evidence-plot-1         story-evidence-plot         "uvicorn agents.serv…"   plot         4 minutes ago        Up 4 minutes (healthy)          
+story-evidence-plot-2         story-evidence-plot         "uvicorn agents.serv…"   plot         About a minute ago   Up About a minute (healthy)     
+story-evidence-postgres-1     postgres:16-alpine          "docker-entrypoint.s…"   postgres     4 minutes ago        Up 4 minutes (healthy)          5432/tcp
+story-evidence-refinement-1   story-evidence-refinement   "uvicorn agents.serv…"   refinement   4 minutes ago        Up 4 minutes (healthy)          
+story-evidence-refinement-2   story-evidence-refinement   "uvicorn agents.serv…"   refinement   About a minute ago   Up About a minute (healthy)     
+story-evidence-worker-1       story-evidence-worker       "python -m app.worker"   worker       4 minutes ago        Up 3 minutes (healthy)          
+story-evidence-worker-2       story-evidence-worker       "python -m app.worker"   worker       About a minute ago   Up About a minute (healthy)     

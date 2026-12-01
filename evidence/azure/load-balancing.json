@@ -1,0 +1,11 @@
+{
+  "measured_at_utc": "2026-12-01T09:50:49.786507+00:00",
+  "url": "http://localhost:8001",
+  "exercise": "compose-balance",
+  "project": "story-evidence",
+  "requests": 100,
+  "requests_by_backend": {
+    "api1": 50,
+    "api2": 50
+  }
+}

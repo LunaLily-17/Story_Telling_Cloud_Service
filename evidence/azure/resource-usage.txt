@@ -1,0 +1,9 @@
+CONTAINER ID   NAME                                       CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O     PIDS
+63e06d3ad09e   story_telling_cloud_service-gateway-1      0.03%     42.63MiB / 128MiB   33.30%    44.7kB / 30.9kB   0B / 0B       3
+b9f0362de58a   story_telling_cloud_service-api-1          0.45%     62.61MiB / 512MiB   12.23%    84.3kB / 123kB    0B / 0B       2
+16048b07360a   story_telling_cloud_service-worker-1       0.50%     85.2MiB / 512MiB    16.64%    155kB / 111kB     0B / 168kB    2
+cf5921aec4d9   story_telling_cloud_service-postgres-1     3.02%     30.61MiB / 512MiB   5.98%     214kB / 219kB     0B / 54.4MB   8
+27bea714248b   story_telling_cloud_service-dialogue-1     0.10%     39.77MiB / 256MiB   15.54%    2.16kB / 126B     0B / 0B       2
+6422171fff49   story_telling_cloud_service-character-1    0.16%     39.68MiB / 256MiB   15.50%    2.04kB / 126B     0B / 0B       2
+8e9169b581a9   story_telling_cloud_service-plot-1         0.15%     39.67MiB / 256MiB   15.50%    2.08kB / 126B     0B / 0B       2
+33810440da67   story_telling_cloud_service-refinement-1   0.14%     39.69MiB / 256MiB   15.50%    1.93kB / 126B     0B / 0B       2

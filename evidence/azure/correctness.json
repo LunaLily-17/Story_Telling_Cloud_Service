@@ -1,0 +1,10 @@
+{
+  "measured_at_utc": "2026-12-01T09:42:23.391659+00:00",
+  "url": "http://localhost:8000",
+  "story_id": "c1416e3c-95b7-494c-9db4-58969edaf643",
+  "committed_version": 1,
+  "completed": 1,
+  "conflicts": 1,
+  "idempotent_replay": true,
+  "different_payload_http_status": 409
+}

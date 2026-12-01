@@ -1,0 +1,26 @@
+{
+  "measured_at_utc": "2026-12-01T09:50:28.929356+00:00",
+  "url": "http://localhost:8001",
+  "exercise": "compose-scale",
+  "project": "story-evidence",
+  "before": {
+    "api": 1,
+    "worker": 1,
+    "plot": 1,
+    "character": 1,
+    "dialogue": 1,
+    "refinement": 1
+  },
+  "after": {
+    "api": 2,
+    "worker": 2,
+    "plot": 2,
+    "character": 2,
+    "dialogue": 2,
+    "refinement": 2
+  },
+  "scale_ready_s": 14.104,
+  "service_check": {
+    "status": "ready"
+  }
+}

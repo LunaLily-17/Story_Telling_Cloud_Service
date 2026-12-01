@@ -1,0 +1,15 @@
+{
+  "measured_at_utc": "2026-12-01T09:49:12.047014+00:00",
+  "url": "http://localhost:8001",
+  "exercise": "compose-crash",
+  "project": "story-evidence",
+  "signal": "SIGKILL",
+  "lease_seconds": 15,
+  "job_id": "0b004469-7633-455b-8b37-5061a4e20c35",
+  "story_id": "57b74dc9-7570-4362-a80a-043daababee5",
+  "attempts": 2,
+  "status": "completed",
+  "submit_to_running_s": 0.226,
+  "kill_to_completion_s": 15.339,
+  "committed_version": 1
+}

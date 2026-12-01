@@ -1,0 +1,23 @@
+CONTAINER ID   NAME                                       CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O     PIDS
+009c6d811302   story-evidence-worker-2                    0.26%     93.38MiB / 512MiB   18.24%    1.5MB / 1.72MB    0B / 143kB    7
+5152406f443b   story-evidence-character-2                 0.13%     40.14MiB / 256MiB   15.68%    149kB / 82.2kB    0B / 0B       2
+66bb7f7ff406   story-evidence-dialogue-2                  0.14%     40.13MiB / 256MiB   15.68%    166kB / 70.1kB    0B / 0B       2
+41dfac5b659f   story-evidence-api-2                       8.33%     70.36MiB / 512MiB   13.74%    2.68MB / 2.72MB   0B / 0B       2
+b31fd4b7eee6   story-evidence-refinement-2                0.13%     40.15MiB / 256MiB   15.68%    219kB / 125kB     0B / 0B       2
+c17f6433713a   story-evidence-plot-2                      9.31%     40.31MiB / 256MiB   15.75%    157kB / 101kB     0B / 0B       2
+20ae1956cafc   story-evidence-gateway-1                   0.09%     42.92MiB / 128MiB   33.53%    3.48MB / 3.58MB   0B / 0B       3
+e62a13ded714   story-evidence-api-1                       8.14%     70.9MiB / 512MiB    13.85%    2.93MB / 3.01MB   0B / 0B       2
+3dbd4d12019f   story-evidence-worker-1                    0.20%     93.5MiB / 512MiB    18.26%    1.59MB / 1.69MB   0B / 262kB    7
+923353f51214   story-evidence-postgres-1                  0.31%     120.4MiB / 512MiB   23.52%    5.75MB / 6.44MB   0B / 8.19kB   28
+78d0ba30bcd4   story-evidence-refinement-1                0.12%     40.14MiB / 256MiB   15.68%    202kB / 115kB     0B / 0B       2
+79549360c4c9   story-evidence-dialogue-1                  0.12%     40.12MiB / 256MiB   15.67%    228kB / 91.8kB    0B / 0B       2
+01a5c3cf1041   story-evidence-plot-1                      0.13%     40.14MiB / 256MiB   15.68%    145kB / 93.6kB    0B / 0B       2
+fb0cd6e49c0a   story-evidence-character-1                 0.09%     40.14MiB / 256MiB   15.68%    154kB / 84.6kB    0B / 0B       2
+63e06d3ad09e   story_telling_cloud_service-gateway-1      0.07%     42.68MiB / 128MiB   33.35%    3.57MB / 3.63MB   0B / 0B       3
+b9f0362de58a   story_telling_cloud_service-api-1          0.42%     74.45MiB / 512MiB   14.54%    5.98MB / 6.18MB   0B / 0B       2
+16048b07360a   story_telling_cloud_service-worker-1       0.25%     94.85MiB / 512MiB   18.52%    3.52MB / 3.63MB   0B / 979kB    7
+cf5921aec4d9   story_telling_cloud_service-postgres-1     3.14%     50.83MiB / 512MiB   9.93%     6.32MB / 7.18MB   0B / 71.7MB   17
+27bea714248b   story_telling_cloud_service-dialogue-1     0.16%     40.21MiB / 256MiB   15.71%    368kB / 150kB     0B / 0B       2
+6422171fff49   story_telling_cloud_service-character-1    0.15%     40.13MiB / 256MiB   15.68%    284kB / 154kB     0B / 0B       2
+8e9169b581a9   story_telling_cloud_service-plot-1         0.14%     40.12MiB / 256MiB   15.67%    283kB / 180kB     0B / 0B       2
+33810440da67   story_telling_cloud_service-refinement-1   9.00%     40.13MiB / 256MiB   15.68%    393kB / 223kB     0B / 0B       2
