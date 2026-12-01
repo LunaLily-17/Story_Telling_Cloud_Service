@@ -1,0 +1,18 @@
+Name:                                                  story-worker
+Namespace:                                             storytelling
+Labels:                                                <none>
+Annotations:                                           <none>
+CreationTimestamp:                                     Tue, 01 Dec 2026 12:11:35 +0000
+Reference:                                             Deployment/story-worker
+Metrics:                                               ( current / target )
+  resource cpu on pods  (as a percentage of request):  65% (65m) / 60%
+Min replicas:                                          2
+Max replicas:                                          3
+Deployment pods:                                       3 current / 3 desired
+Conditions:
+  Type            Status  Reason               Message
+  ----            ------  ------               -------
+  AbleToScale     True    ScaleDownStabilized  recent recommendations were higher than current one, applying the highest recent recommendation
+  ScalingActive   True    ValidMetricFound     the HPA was able to successfully calculate a replica count from cpu resource utilization (percentage of request)
+  ScalingLimited  True    TooManyReplicas      the desired replica count is more than the maximum replica count
+Events:           <none>

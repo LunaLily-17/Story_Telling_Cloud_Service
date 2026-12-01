@@ -1,0 +1,38 @@
+{
+  "measured_at_utc": "2026-12-01T23:19:21.711535+00:00",
+  "url": "http://127.0.0.1:8080",
+  "label": "shared-azure-hpa-test",
+  "model_mode": "mock",
+  "poll_interval_s": 0.2,
+  "cases": [
+    {
+      "workload": "independent",
+      "users": 5,
+      "rounds": 5,
+      "started_after_s": 0.131,
+      "duration_s": 3.446,
+      "submitted": 25,
+      "completed": 25,
+      "conflicts": 0,
+      "failed": 0,
+      "poll_requests": 86,
+      "http_requests_per_s": 32.21,
+      "jobs_per_s": 7.25,
+      "completed_chapters_per_s": 7.25,
+      "completion_pct": 100.0,
+      "conflict_pct": 0.0,
+      "submission_ms": {
+        "p50": 30.24,
+        "p95": 152.17
+      },
+      "terminal_ms": {
+        "p50": 575.59,
+        "p95": 915.44
+      },
+      "completed_ms": {
+        "p50": 575.59,
+        "p95": 915.44
+      }
+    }
+  ]
+}
