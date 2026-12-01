@@ -1,0 +1,7 @@
+NAME           REFERENCE                 TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+character      Deployment/character      cpu: 4%/60%    2         3         2          11h
+dialogue       Deployment/dialogue       cpu: 4%/60%    2         3         2          11h
+plot           Deployment/plot           cpu: 4%/60%    2         3         2          12h
+refinement     Deployment/refinement     cpu: 4%/60%    2         3         2          11h
+story-api      Deployment/story-api      cpu: 4%/60%    2         3         2          11h
+story-worker   Deployment/story-worker   cpu: 56%/60%   2         3         3          11h

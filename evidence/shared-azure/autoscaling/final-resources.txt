@@ -1,0 +1,4 @@
+NAME        CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+vm-zone-1   423m         21%      2414Mi          64%         
+vm-zone-2   286m         14%      2776Mi          73%         
+vm-zone-3   114m         5%       2233Mi          59%         

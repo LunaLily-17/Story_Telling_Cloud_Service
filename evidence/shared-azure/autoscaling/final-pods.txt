@@ -1,0 +1,19 @@
+NAME                               READY   STATUS      RESTARTS        AGE     IP             NODE        NOMINATED NODE   READINESS GATES
+character-7567574466-bjqbj         1/1     Running     0               9m53s   [REDACTED-IP]    vm-zone-3   <none>           <none>
+character-7567574466-gw6mj         1/1     Running     0               9m47s   [REDACTED-IP]    vm-zone-1   <none>           <none>
+dialogue-579ff76cb6-mnrlh          1/1     Running     0               9m33s   [REDACTED-IP]    vm-zone-2   <none>           <none>
+dialogue-579ff76cb6-mwrsz          1/1     Running     0               9m41s   [REDACTED-IP]    vm-zone-3   <none>           <none>
+plot-5b45859f99-4p7n2              1/1     Running     0               25m     [REDACTED-IP]    vm-zone-3   <none>           <none>
+plot-5b45859f99-vbfkz              1/1     Running     0               25m     [REDACTED-IP]    vm-zone-1   <none>           <none>
+postgres-6bb78577d9-4g7vb          1/1     Running     7 (4h27m ago)   4d11h   [REDACTED-IP]   vm-zone-1   <none>           <none>
+postgres-standby-68645c4cd-948md   1/1     Running     1 (4h27m ago)   8h      [REDACTED-IP]    vm-zone-2   <none>           <none>
+postgres-standby-init              0/1     Completed   0               8h      <none>         vm-zone-2   <none>           <none>
+refinement-7c76794f-5j8kw          1/1     Running     0               9m15s   [REDACTED-IP]    vm-zone-2   <none>           <none>
+refinement-7c76794f-dp2sj          1/1     Running     0               9m21s   [REDACTED-IP]    vm-zone-3   <none>           <none>
+story-api-5c9b4d566c-rt5s5         1/1     Running     1 (4h27m ago)   11h     [REDACTED-IP]    vm-zone-2   <none>           <none>
+story-api-5c9b4d566c-wrjkx         1/1     Running     2 (4h27m ago)   11h     [REDACTED-IP]    vm-zone-1   <none>           <none>
+story-migrate-gsmk9                0/1     Completed   0               4d9h    <none>         vm-zone-1   <none>           <none>
+story-migrate-mc7gd-7k9f5          0/1     Completed   0               4d2h    <none>         vm-zone-2   <none>           <none>
+story-worker-78f6669cd8-27l5r      1/1     Running     1 (4h27m ago)   11h     [REDACTED-IP]     vm-zone-2   <none>           <none>
+story-worker-78f6669cd8-2dbk5      1/1     Running     2 (4h27m ago)   11h     [REDACTED-IP]   vm-zone-1   <none>           <none>
+story-worker-78f6669cd8-7jshx      1/1     Running     2 (4h27m ago)   11h     [REDACTED-IP]   vm-zone-1   <none>           <none>
