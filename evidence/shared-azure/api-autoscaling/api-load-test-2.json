@@ -1,0 +1,38 @@
+{
+  "measured_at_utc": "2026-12-01T23:57:53.368631+00:00",
+  "url": "http://127.0.0.1:8080",
+  "label": "api-autoscaling-test-2",
+  "model_mode": "mock",
+  "poll_interval_s": 0.2,
+  "cases": [
+    {
+      "workload": "independent",
+      "users": 10,
+      "rounds": 30,
+      "started_after_s": 0.143,
+      "duration_s": 32.721,
+      "submitted": 300,
+      "completed": 300,
+      "conflicts": 0,
+      "failed": 0,
+      "poll_requests": 1557,
+      "http_requests_per_s": 56.75,
+      "jobs_per_s": 9.17,
+      "completed_chapters_per_s": 9.17,
+      "completion_pct": 100.0,
+      "conflict_pct": 0.0,
+      "submission_ms": {
+        "p50": 30.39,
+        "p95": 87.49
+      },
+      "terminal_ms": {
+        "p50": 914.88,
+        "p95": 1198.05
+      },
+      "completed_ms": {
+        "p50": 914.88,
+        "p95": 1198.05
+      }
+    }
+  ]
+}

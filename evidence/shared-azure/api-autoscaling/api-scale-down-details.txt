@@ -1,0 +1,21 @@
+Name:                                                  story-api
+Namespace:                                             storytelling
+Labels:                                                <none>
+Annotations:                                           <none>
+CreationTimestamp:                                     Tue, 01 Dec 2026 12:11:35 +0000
+Reference:                                             Deployment/story-api
+Metrics:                                               ( current / target )
+  resource cpu on pods  (as a percentage of request):  4% (4m) / 60%
+Min replicas:                                          2
+Max replicas:                                          3
+Deployment pods:                                       2 current / 2 desired
+Conditions:
+  Type            Status  Reason            Message
+  ----            ------  ------            -------
+  AbleToScale     True    ReadyForNewScale  recommended size matches current size
+  ScalingActive   True    ValidMetricFound  the HPA was able to successfully calculate a replica count from cpu resource utilization (percentage of request)
+  ScalingLimited  True    TooFewReplicas    the desired replica count is less than the minimum replica count
+Events:
+  Type    Reason             Age   From                       Message
+  ----    ------             ----  ----                       -------
+  Normal  SuccessfulRescale  63s   horizontal-pod-autoscaler  New size: 2; reason: All metrics below target
