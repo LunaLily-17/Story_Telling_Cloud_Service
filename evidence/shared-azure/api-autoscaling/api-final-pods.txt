@@ -1,0 +1,2 @@
+story-api-5c9b4d566c-rt5s5         1/1     Running     1 (5h11m ago)   12h     [REDACTED-IP]    vm-zone-2   <none>           <none>
+story-api-5c9b4d566c-wrjkx         1/1     Running     2 (5h11m ago)   12h     [REDACTED-IP]    vm-zone-1   <none>           <none>
